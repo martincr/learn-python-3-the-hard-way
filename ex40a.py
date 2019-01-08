@@ -19,6 +19,7 @@ class MyStuff(object):
         print("I AM CLASSY APPLES!")
 
 
+# class style
 thing = MyStuff()
 thing.apple()
 print(thing.tangerine)
