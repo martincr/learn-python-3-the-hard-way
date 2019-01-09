@@ -1,1 +1,1 @@
-Leave Python 3 The Hard Way, July 4, 2017 Edition
+Learn Python 3 The Hard Way, July 4, 2017 Edition
